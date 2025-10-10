@@ -15,6 +15,15 @@ function TopicPage() {
     <div className="p-4">
       <h1 className="text-2xl font-bold mb-4">{topic.title}</h1>
       <LessonContent filePath={topic.path} />
+
+      <div className="mt-6">
+        <a
+          href={`/lesson/${lessonId}`}
+          className="text-blue-600 hover:underline"
+        >
+          ← Kembali ke Daftar Topik
+        </a>
+      </div>
     </div>
   );
 }
