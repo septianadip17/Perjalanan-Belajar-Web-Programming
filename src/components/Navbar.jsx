@@ -1,9 +1,11 @@
-import React from 'react'
+import React from "react";
 
 const Navbar = () => {
   return (
-    <div>Navbar</div>
-  )
-}
+    <nav className="p-4 bg-blue-600 text-white font-bold text-lg">
+      My Learning Journey
+    </nav>
+  );
+};
 
-export default Navbar
+export default Navbar;

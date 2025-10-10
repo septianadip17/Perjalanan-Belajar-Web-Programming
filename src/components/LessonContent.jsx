@@ -1,9 +1,20 @@
-import React from 'react'
+import { useEffect, useState } from "react";
+import ReactMarkdown from "react-markdown";
 
-const LessonContent = () => {
+function LessonContent({ filePath }) {
+  const [content, setContent] = useState("");
+
+  useEffect(() => {
+    fetch(filePath)
+      .then((res) => res.text())
+      .then((text) => setContent(text));
+  }, [filePath]);
+
   return (
-    <div>LessonContent</div>
-  )
+    <div className="prose p-4">
+      <ReactMarkdown>{content}</ReactMarkdown>
+    </div>
+  );
 }
 
-export default LessonContent
+export default LessonContent;
