@@ -1,25 +1,24 @@
-import { useParams } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import lessons from "../data/lessons.json";
-import LessonContent from "../components/LessonContent";
 
 function LessonPage() {
-  const { id } = useParams();
-  const lesson = lessons.find((l) => l.id === id);
+  const { lessonId } = useParams();
+  const lesson = lessons.find((l) => l.id === lessonId);
 
-  if (!lesson) return <div>Materi tidak ditemukan</div>;
+  if (!lesson) return <div className="p-4">Materi tidak ditemukan</div>;
 
   return (
     <div className="p-4">
       <h1 className="text-2xl font-bold mb-4">{lesson.title}</h1>
-      <ul className="mb-4">
+      <ul className="space-y-2">
         {lesson.topics.map((topic) => (
           <li key={topic.id}>
-            <a
-              href={topic.path}
+            <Link
+              to={`/lesson/${lesson.id}/${topic.id}`}
               className="text-blue-600 hover:underline"
             >
               {topic.title}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>
