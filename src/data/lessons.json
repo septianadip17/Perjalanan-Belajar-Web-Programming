@@ -2,30 +2,27 @@
     "id": "html",
     "title": "HTML",
     "topics": [{
-        "id": "intro",
-        "title": "Pengenalan HTML",
-        "path": "/content/html/intro.md"
-      },
-      {
-        "id": "tags",
-        "title": "Tag Dasar HTML",
-        "path": "/content/html/tags.md"
-      }
-    ]
+      "id": "pengenalan",
+      "title": "Pengenalan HTML",
+      "path": "/lessons/html/pengenalan.md"
+    }]
   },
   {
     "id": "css",
     "title": "CSS",
     "topics": [{
-        "id": "intro",
-        "title": "Dasar CSS",
-        "path": "/content/css/intro.md"
-      },
-      {
-        "id": "layout",
-        "title": "Layout dengan Flex dan Grid",
-        "path": "/content/css/layout.md"
-      }
-    ]
+      "id": "pengenalan",
+      "title": "Pengenalan CSS",
+      "path": "/lessons/css/pengenalan.md"
+    }]
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "topics": [{
+      "id": "pengenalan",
+      "title": "Pengenalan JavaScript",
+      "path": "/lessons/javascript/pengenalan.md"
+    }]
   }
 ]

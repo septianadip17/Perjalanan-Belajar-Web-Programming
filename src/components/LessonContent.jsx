@@ -7,11 +7,12 @@ function LessonContent({ filePath }) {
   useEffect(() => {
     fetch(filePath)
       .then((res) => res.text())
-      .then((text) => setContent(text));
+      .then((text) => setContent(text))
+      .catch(() => setContent("Gagal memuat konten."));
   }, [filePath]);
 
   return (
-    <div className="prose p-4">
+    <div className="prose max-w-none">
       <ReactMarkdown>{content}</ReactMarkdown>
     </div>
   );
