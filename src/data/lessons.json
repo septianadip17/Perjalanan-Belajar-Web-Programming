@@ -1,0 +1,51 @@
+[{
+    "id": "html",
+    "title": "HTML",
+    "topics": [{
+        "id": "introduction",
+        "title": "Introduction to HTML",
+        "path": "/lessons/html/introduction.md"
+      },
+      {
+        "id": "basic-structure",
+        "title": "Basic Structure",
+        "path": "/lessons/html/basic-structure.md"
+      },
+      {
+        "id": "common-tags",
+        "title": "Common HTML Tags",
+        "path": "/lessons/html/common-tags.md"
+      }
+    ]
+  },
+  {
+    "id": "css",
+    "title": "CSS",
+    "topics": [{
+        "id": "introduction",
+        "title": "Introduction to CSS",
+        "path": "/lessons/css/introduction.md"
+      },
+      {
+        "id": "selectors",
+        "title": "CSS Selectors",
+        "path": "/lessons/css/selectors.md"
+      }
+    ]
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "topics": [{
+        "id": "introduction",
+        "title": "Introduction to JavaScript",
+        "path": "/lessons/javascript/introduction.md"
+      },
+      {
+        "id": "variables",
+        "title": "Variables and Constants",
+        "path": "/lessons/javascript/variables.md"
+      }
+    ]
+  }
+]
